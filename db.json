@@ -1,0 +1,32 @@
+{
+    "cursos":[
+        {
+            "id":1,
+            "nome" : "mtec pi desenvolvimento de sistemas",
+            "disciplinas": ["web 3, pam 2, bd3"],
+            "carga horaria": "3600"
+        },
+        {
+            "id":2,
+            "nome": "mtec desenvolvimento de sistemas",
+            "disciplinas" : "web 3, pam 2, bd3",
+            "carga horaria" : "1200"
+        },
+        {
+            
+            "id":3,
+            "nome": "mtec n informatica",
+            "disciplinas" : "web 3, pam 2, bd3",
+            "carga horaria" : "1200"
+
+
+        },
+        {
+            "id":4,
+            "nome": "mtec n informatica para internet",
+            "disciplinas" : "web 3, pam 2, bd3",
+            "carga horaria" : "1200"
+        }
+
+    ]
+}
