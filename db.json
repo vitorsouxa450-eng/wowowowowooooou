@@ -28,5 +28,13 @@
             "carga horaria" : "1200"
         }
 
+    ],
+
+    ["PROFESSORES" : [
+        {"id":1, "votto"},
+        {"id":2, "alicia"},
+        {"id":3, "daniel"},
+        {"id" :4, "heliene"},
     ]
+]
 }
